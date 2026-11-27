@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-27",
+  "source_count": 1,
+  "item_count": 1,
+  "items": [
+    {
+      "name": "80,000 Tons of Liberté",
+      "url": "https://news.usni.org/2026/11/27/80000-tons-of-liberte",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-11-27",
+      "date_found": "2026-11-27",
+      "summary": "PARIS — The namesake of France’s next nuclear aircraft carrier isn’t a place or a person. It’s an idea. Pushed from the continent by Nazi hordes in 1940, Charles de Gaulle established a government in exile in London and a ragtag fleet of French ships carried on as France Libre – Free France. At 80,000 tons, FS France Libre will be the largest warship in France’s history when it is delivered to the Marine Nationale in 2038. The nuclear-powered aircraft carrier will be the centerpiece of a naval-focused defense buildup as European anxiety rises over a dangerous Russia and the",
+      "full_text": "",
+      "tags": [
+        "Aviation",
+        "News & Analysis",
+        "Submarine Forces",
+        "Surface Forces",
+        "EMALS",
+        "Euronaval 2026",
+        "FS France Libre (R92)",
+        "General Atomics",
+        "PANG"
+      ],
+      "_carrier_keywords": [
+        "aircraft carrier",
+        "carrier"
+      ],
+      "_match_count": 2
+    }
+  ]
+}
