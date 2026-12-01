@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-01",
+  "source_count": 1,
+  "item_count": 2,
+  "items": [
+    {
+      "name": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
+      "url": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-11-30",
+      "date_found": "2026-12-01",
+      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Nov. 30, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship. Total Battle Force Deployed Underway 286 (USS 228, USNS 58) 100 (USS 71, USNS 29) (46 FDNF, 54 Rotational) 61 (59 Deployed, 2 Local) In Japan USS Tripoli (LHA-7) is in port in Sasebo, Japan. USS Anchorage (LPD-23), assigned to the Makin Island Amphibious Ready Group, is in Naval Support Activity Yokosuka,",
+      "full_text": "",
+      "tags": [
+        "Aviation",
+        "Fleet Tracker",
+        "Foreign Forces",
+        "Surface Forces",
+        "U.S. Marine Corps",
+        "U.S. Navy",
+        "USS Boxer (LHD-4)",
+        "USS George H.W. Bush (CVN-77)",
+        "USS George Washington (CVN-73)",
+        "USS Makin Island (LHD-8)",
+        "USS Theodore Roosevelt (CVN-71)",
+        "USS Tripoli (LHA-7)"
+      ],
+      "_carrier_keywords": [
+        "carrier",
+        "carrier strike group",
+        "CSG"
+      ],
+      "_match_count": 3
+    },
+    {
+      "name": "George Washington Carrier Strike Group Now in the South China Sea",
+      "url": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-11-30",
+      "date_found": "2026-12-01",
+      "summary": "The George Washington Carrier Strike Group is in the South China Sea following operations in the Middle East, USNI News has learned.  USS George Washington (CVN-73) and destroyer escorts USS John Finn (DDG-113), USS Milius (DDG-69) and USS Higgins (DDG-76) were in the South China Sea as of Monday, a Navy official confirmed. Flagship George Washington was eastbound in the Singapore Strait on Sunday, according to local ship spotters.  The group is homeported in Yokosuka, Japan.  George Washington departed on May 23 from Japan for a Western Pacific deployment. The carrier arrived in U.S. 5th Fleet on Aug. 19 to",
+      "full_text": "",
+      "tags": [
+        "Aviation",
+        "News & Analysis",
+        "Surface Forces",
+        "U.S. Navy",
+        "aviation",
+        "George Washington Carrier Strike Group",
+        "us navy",
+        "USS George Washington (CVN-73)",
+        "USS HIggins (DDG-76)",
+        "USS John Finn (DDG-113)",
+        "USS Milius (DDG-69)"
+      ],
+      "_carrier_keywords": [
+        "carrier",
+        "CVN",
+        "carrier strike group",
+        "USS George Washington"
+      ],
+      "_match_count": 4
+    }
+  ]
+}
