@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-04",
+  "source_count": 1,
+  "item_count": 1,
+  "items": [
+    {
+      "name": "USNI News Western Pacific Pulse: Dec. 4, 2026",
+      "url": "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-12-04",
+      "date_found": "2026-12-04",
+      "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week.  In the South China Sea Aircraft carrier USS George Washington (CVN-73) and embarked Carrier Air Wing (CVW-5) were operating in the South China Sea as of Thursday. George Washington (CVN-73) and destroyer escorts USS John Finn (DDG-113), USS Milius (DDG-69) and USS Higgins (DDG-76) sailed through the Singapore Strait on Sunday to enter the South China Sea, USNI News reported. All four ships are homeported in Japan. Near Scarborough Shoal Naval and air units of the People’s Liberation Army Southern Theater",
+      "full_text": "",
+      "tags": [
+        "Aviation",
+        "China",
+        "News & Analysis",
+        "Russia",
+        "Submarine Forces",
+        "Surface Forces",
+        "U.S. Air Force",
+        "U.S. Army",
+        "U.S. Coast Guard",
+        "U.S. Marine Corps",
+        "U.S. Navy",
+        "U.S. Space Force",
+        "Western Pacific Pulse",
+        "aviation",
+        "Foreign Forces",
+        "us navy"
+      ],
+      "_carrier_keywords": [
+        "aircraft carrier",
+        "carrier",
+        "CVN",
+        "USS George Washington"
+      ],
+      "_match_count": 4
+    }
+  ]
+}
