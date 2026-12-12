@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-12",
+  "source_count": 1,
+  "item_count": 2,
+  "items": [
+    {
+      "name": "USS George Washington Returns to Japan After Nearly 7-month Patrol",
+      "url": "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-12-12",
+      "date_found": "2026-12-12",
+      "summary": "USS George Washington (CVN-73) returned to Yokosuka, Japan, following a nearly seven-month patrol that saw the forward-deployed carrier spend three months in the Middle East.  George Washington came into Yokosuka late Friday Eastern Standard Time, according to local ship spotters. The carrier, which is homeported in Japan, initially departed in May for its Spring patrol.  The time underway was unprecedented. Historically, forward-deployed carriers typically conduct two patrols that are about 90 days in the Western Pacific a year.  “What this crew just proved in 7th Fleet and in 5th Fleet should reassure our allies and partners: when called, we can",
+      "full_text": "",
+      "tags": [
+        "News & Analysis",
+        "Surface Forces",
+        "U.S. Navy",
+        "Iran",
+        "Japan",
+        "middle east",
+        "us navy",
+        "USS George Washington (CVN-73)"
+      ],
+      "_carrier_keywords": [
+        "carrier",
+        "CVN",
+        "USS George Washington"
+      ],
+      "_match_count": 3
+    },
+    {
+      "name": "USNI News Western Pacific Pulse: Dec. 11, 2026",
+      "url": "https://news.usni.org/2026/12/11/usni-news-western-pacific-pulse-dec-11-2026",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-12-11",
+      "date_found": "2026-12-12",
+      "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week.  In the Pacific Ocean Aircraft carrier USS George Washington (CVN-73) with embarked Carrier Air Wing (CVW) 5 was sailing through the Pacific Ocean south of Japan on Friday. GW is due to return to its homeport of Commander Fleet Activities Yokosuka in the coming days following a near seven-month deployment. The carrier has been conducting drills with Japan Maritime Self Defense Force (JMSDF) ships over the past week. From Saturday to Sunday, George Washington together with destroyers USS Howard (DDG-83) and",
+      "full_text": "",
+      "tags": [
+        "Aviation",
+        "China",
+        "Foreign Forces",
+        "News & Analysis",
+        "Russia",
+        "Surface Forces",
+        "U.S. Coast Guard",
+        "U.S. Marine Corps",
+        "U.S. Navy",
+        "Western Pacific Pulse",
+        "us coast guard",
+        "US Marine Corps",
+        "us navy",
+        "Western Pacific"
+      ],
+      "_carrier_keywords": [
+        "aircraft carrier",
+        "carrier",
+        "CVN",
+        "USS George Washington"
+      ],
+      "_match_count": 4
+    }
+  ]
+}
