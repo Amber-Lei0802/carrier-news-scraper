@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-15",
+  "source_count": 2,
+  "item_count": 3,
+  "items": [
+    {
+      "name": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
+      "url": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-12-14",
+      "date_found": "2026-12-15",
+      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 14, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship. In Japan USS Tripoli (LHA-7) is in port in Sasebo, Japan. Aircraft carrier USS George Washington (CVN-73) returned Saturday to Yokosuka, Japan, completing a 7-month patrol. Carrier Strike Group 5 Carrier USS George Washington (CVN-73), homeported in Yokosuka, Japan. Carrier Air Wing 5 The “Royal Maces” of Strike",
+      "full_text": "",
+      "tags": [
+        "Aviation",
+        "Fleet Tracker",
+        "Surface Forces",
+        "U.S. Coast Guard",
+        "U.S. Marine Corps",
+        "U.S. Navy",
+        "Boxer Amphibious Ready Group",
+        "Makin Island Amphibious Ready Group",
+        "us navy",
+        "USS Abraham Lincoln (CVN-72)",
+        "USS George H.W. Bush (CVN-77)",
+        "USS George Washington (CVN-73)",
+        "USS Nimitz (CVN-68)",
+        "USS Theodore Roosevelt (CVN-71)"
+      ],
+      "_carrier_keywords": [
+        "aircraft carrier",
+        "carrier",
+        "CVN",
+        "carrier strike group",
+        "CSG",
+        "USS George Washington"
+      ],
+      "_match_count": 6
+    },
+    {
+      "name": "Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
+      "url": "https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-12-14",
+      "date_found": "2026-12-15",
+      "summary": "Royal Navy aircraft carrier HMS Queen Elizabeth (R08) returned home to Portsmouth on Friday, wrapping up a three-month training period in preparation to lead the U.K. Carrier Strike Group in 2027.  Queen Elizabeth is slated to take over as the flagship of the U.K. CSG in late 2027. The Royal Navy splits its two carriers with one assigned as the high readiness carrier that leads the CSG while the other undertakes a maintenance period. HMS Prince of Wales (R08), the current flagship of the U.K. CSG, returned home to Portsmouth on Nov. 16, wrapping up its two-phase Operation Firecrest deployment",
+      "full_text": "",
+      "tags": [
+        "Aviation",
+        "Foreign Forces",
+        "News & Analysis",
+        "Surface Forces",
+        "HMS Queen Elizabeth (R08)",
+        "Royal Navy"
+      ],
+      "_carrier_keywords": [
+        "aircraft carrier",
+        "carrier",
+        "carrier strike group",
+        "CSG"
+      ],
+      "_match_count": 4
+    },
+    {
+      "name": "USS George Washington Carrier Strike Group returns from 7-month deployment",
+      "url": "https://www.navytimes.com/news/your-navy/2026/12/14/uss-george-washington-carrier-strike-group-returns-from-7-month-deployment/",
+      "source": "Navy Times",
+      "source_domain": "navytimes.com",
+      "date_published": "2026-12-14",
+      "date_found": "2026-12-15",
+      "summary": "The USS George Washington Carrier Strike Group returned Saturday to its homeport in Japan after supporting combat operations in the Middle East.",
+      "full_text": "The USS George Washington Carrier Strike Group arrived at its homeport in Yokosuka, Japan, on Saturday following a seven-month deployment to the U.S. 5th and 7th Fleet area of operations.\n\nThe forward-deployed Nimitz-class aircraft carrier USS George Washington supported combat operations for the Iran war and helped enforce the U.S. naval blockade preventing Iranian-flagged vessels from entering or exiting the Strait of Hormuz.\n\n“USS George Washington’s return to Yokosuka is a proud moment for our sailors, their families and the community that supported us throughout this demanding deployment,” said Rear Adm. Jeffrey Heames, commander of Carrier Strike Group 5 and Task Force 70. “Japan is more than where we serve. It is our home, and we are grateful to be back.”\n\nThe Washington left Yokosuka on May 22 for a regularly scheduled deployment to the Indo-Pacific, where it participated in military exercises in the Philippine and South China Seas.\n\nIt etched its name in the history books along the way with the ship’s 200,000th fixed-wing aircraft recovery.\n\nThe ship arrived in the Middle East in mid-August to relieve the USS Abraham Lincoln during itshistoric10-month deployment in which sailors went 264 consecutive days without a port call.\n\nIn the 5th Fleet area of operations, the Washington and its 5,000 sailors completed 8,917 sorties and 33 replenishments-at-sea, while transferring over 17.1 million gallons of jet fuel.\n\nThe carrier stayed in the U.S. Central Command theatre for three months beforereturningto the U.S. 7th Fleet area of operations in November.\n\nThe mental health of some service members aboard ships from the George Washington Carrier Strike Group took a hit after the start of Operation Epic Fury on Feb. 28, 2026.\n\nActing Navy Secretary Hung Caoinformedlawmakers last week that nine sailors attempted suicide and one died by suicide in that timeframe.\n\nRiley Ceder is a reporter at Military Times, where he covers breaking news, criminal justice, investigations, and cyber. He previously worked as an investigative practicum student at The Washington Post, where he contributed to the Abused by the Badge investigation.",
+      "tags": [
+        "Daily News Roundup",
+        "News",
+        "Newsletters",
+        "Your Navy",
+        "5th fleet",
+        "7th fleet",
+        "Iran war",
+        "japan",
+        "Nimitz-class",
+        "USS George Washington Carrier Strike Group",
+        "Yokosuka"
+      ],
+      "_carrier_keywords": [
+        "aircraft carrier",
+        "carrier",
+        "carrier strike group",
+        "Nimitz-class",
+        "USS Abraham Lincoln",
+        "USS George Washington"
+      ],
+      "_match_count": 6
+    }
+  ]
+}
