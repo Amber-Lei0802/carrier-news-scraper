@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-19",
+  "source_count": 1,
+  "item_count": 2,
+  "items": [
+    {
+      "name": "‘Fulfill the Demands of Our Country’",
+      "url": "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-12-18",
+      "date_found": "2026-12-19",
+      "summary": "NAVAL SUPPORT ACTIVITY HAMPTON ROADS, Va. — It wasn’t long after Adm. Karl Thomas took charge of U.S. Fleet Forces that things started to get busy – real busy. Less than a month after Thomas passed through the side boys of USS Harry S. Truman (CVN-75) to take charge of U.S. forces in the Atlantic, the largest naval buildup in the Caribbean Sea since the Cuban Missile Crisis launched the mission to capture former Venezuelan president Nicolás Maduro. Six weeks later, the U.S. kicked off Operation Epic Fury in late February with two carriers and more than a dozen destroyers",
+      "full_text": "",
+      "tags": [
+        "Aviation",
+        "News & Analysis",
+        "Submarine Forces",
+        "Surface Forces",
+        "U.S. Navy",
+        "U.S. Fleet Forces Command"
+      ],
+      "_carrier_keywords": [
+        "carrier",
+        "CVN",
+        "USS Harry S. Truman"
+      ],
+      "_match_count": 3
+    },
+    {
+      "name": "USNI News Western Pacific Pulse: Dec. 18, 2026",
+      "url": "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-12-18",
+      "date_found": "2026-12-19",
+      "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week.  In Yokosuka, Japan U.S. Navy ships returned to their homeport of Commander Fleet Activities Yokosuka (CFAY) this week following patrols to the Middle East. Aircraft carrier USS George Washington (CVN-73) returned on Saturday to Yokosuka, following a seven-month patrol to U.S. 7th and 5th fleets, reported USNI News. Following its return, the carrier conducted an all-hands call on Friday. Also returning to CFAY on Saturday was destroyer USS John Finn (DDG-113), which concluded a 337-day independent deployment to U.S. 7th and",
+      "full_text": "",
+      "tags": [
+        "Aviation",
+        "Foreign Forces",
+        "News & Analysis",
+        "Russia",
+        "Surface Forces",
+        "U.S. Coast Guard",
+        "U.S. Marine Corps",
+        "U.S. Navy",
+        "Western Pacific Pulse",
+        "aviation",
+        "us coast guard",
+        "US Marine Corps",
+        "us navy"
+      ],
+      "_carrier_keywords": [
+        "aircraft carrier",
+        "carrier",
+        "CVN",
+        "USS George Washington"
+      ],
+      "_match_count": 4
+    }
+  ]
+}
