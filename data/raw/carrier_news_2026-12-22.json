@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-22",
+  "source_count": 1,
+  "item_count": 1,
+  "items": [
+    {
+      "name": "USS Arlington enters dry dock for unplanned maintenance",
+      "url": "https://www.navytimes.com/news/your-navy/2026/12/21/uss-arlington-enters-dry-dock-for-unplanned-maintenance/",
+      "source": "Navy Times",
+      "source_domain": "navytimes.com",
+      "date_published": "2026-12-21",
+      "date_found": "2026-12-22",
+      "summary": "The amphibious ship USS Arlington pulled into Newport News, Virginia, for an unscheduled maintenance pit stop several months before a scheduled deployment.",
+      "full_text": "The San Antonio-class amphibious transport dock USS Arlington is undergoing unscheduled maintenance in Newport News, Virginia, before its expected deployment in the coming months.\n\nThe repairs did not stem from a mishap or accident, a Navy official told Military Times.USNIwas first to report.\n\n“USS Arlington (LPD 24) entered dry dock at HII’s Newport News Shipbuilding division to address a maintenance requirement identified outside the warship’s previously scheduled maintenance plan,” the Navy said.\n\nThe Arlington is a component of the Kearsarge Amphibious Ready Group, which also includes the Wasp-class amphibious assault ship USS Kearsarge and the Whidbey Island-class amphibious landing dock ship USS Tortuga.\n\nThe Kearsarge ARG and the embarked 26th Marine Expeditionary Unit completed a 10-day Amphibious Squadron/MEU Integration Training on Dec. 13, off the coast of North Carolina.\n\nDuring the training, sailors assigned to the Arlington were embarked on the San Antonio-class amphibious transport dock USS San Antonio.\n\nThe integration exercise is one of the first installments in a pre-deployment ramp-up that typically occurs four months before service members are mobilized,accordingto the Marine Corps.\n\nThough the Arlington is currently housed at HII’s Newport News Shipbuilding division in Virginia, the shipbuilder will not lead maintenance and will instead hand responsibility to other construction entities.\n\n“HII is only providing the dry dock facility; the Navy will contract the work to another vendor so current aircraft carrier and submarine work at NNS will not be impacted,” an HII spokesperson said. “We understand the importance of fleet readiness and are humbled to contribute to the mission in this way.”\n\nRiley Ceder is a reporter at Military Times, where he covers breaking news, criminal justice, investigations, and cyber. He previously worked as an investigative practicum student at The Washington Post, where he contributed to the Abused by the Badge investigation.",
+      "tags": [
+        "Daily News Roundup",
+        "News",
+        "Newsletters",
+        "Your Navy",
+        "deployment",
+        "Kearsarge Amphibious Ready Group",
+        "unscheduled maintenance",
+        "USS Arlington",
+        "USS Kearsarge",
+        "USS Tortuga"
+      ],
+      "_carrier_keywords": [
+        "aircraft carrier",
+        "carrier"
+      ],
+      "_match_count": 2
+    }
+  ]
+}
