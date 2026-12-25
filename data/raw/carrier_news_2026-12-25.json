@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-25",
+  "source_count": 1,
+  "item_count": 1,
+  "items": [
+    {
+      "name": "USNI News 2026 Dateline Tracker",
+      "url": "https://news.usni.org/2026/12/25/usni-news-2026-dateline-tracker",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-12-25",
+      "date_found": "2026-12-25",
+      "summary": "These are the approximate locations of stories written by USNI News staff writers and contributors throughout the world in 2026.  At the Pentagon USNI News sat down with Navy leadership and attended press briefings at the Pentagon on multiple occasions in 2026. Coverage included how the military was weighing moving ships through the Strait of Hormuz and Caudle’s ideas for new ship formations.  In one of Caudle’s first interviews as CNO, he told USNI News he is crafting a plan for formations beyond the carrier strike group that don’t have peak military capability, but are good enough to meet the",
+      "full_text": "",
+      "tags": [
+        "News & Analysis",
+        "U.S. Coast Guard",
+        "U.S. Marine Corps",
+        "U.S. Navy"
+      ],
+      "_carrier_keywords": [
+        "carrier",
+        "carrier strike group"
+      ],
+      "_match_count": 2
+    }
+  ]
+}
