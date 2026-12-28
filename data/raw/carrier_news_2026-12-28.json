@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-28",
+  "source_count": 1,
+  "item_count": 1,
+  "items": [
+    {
+      "name": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
+      "url": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-12-28",
+      "date_found": "2026-12-28",
+      "summary": "These are the approximate positions of the U.S. Navy&#8217;s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 28, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship. Total Battle Force Deployed Underway 288 (USS 230, USNS 58) 97 (USS 70, USNS 27) (46 FDNF, 51 Rotational) 51 (51 Deployed, 0 Local) In Japan USS Tripoli (LHA-7) is in port in Sasebo, Japan. Aircraft carrier USS George Washington (CVN-73) is in port in Yokosuka, Japan. In",
+      "full_text": "",
+      "tags": [
+        "Documents",
+        "Fleet Tracker",
+        "News & Analysis",
+        "Surface Forces",
+        "U.S. Coast Guard",
+        "U.S. Marine Corps",
+        "U.S. Navy",
+        "Coast Guard Cutter Polar Star",
+        "USNS Comfort (T-AH 20)",
+        "USS Boxer (LHD-4)",
+        "USS George H.W. Bush (CVN-77)",
+        "USS George Washington (CVN-73)",
+        "USS Makin Island (LHD-8)",
+        "USS Theodore Roosevelt (CVN-71)",
+        "USS Tripoli (LHA-7)"
+      ],
+      "_carrier_keywords": [
+        "aircraft carrier",
+        "carrier",
+        "CVN",
+        "carrier strike group",
+        "CSG",
+        "USS George Washington"
+      ],
+      "_match_count": 6
+    }
+  ]
+}
