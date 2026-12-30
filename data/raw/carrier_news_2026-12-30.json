@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-30",
+  "source_count": 1,
+  "item_count": 1,
+  "items": [
+    {
+      "name": "China Studying 6th Generation Carrier Fighter, Says Pentagon",
+      "url": "https://news.usni.org/2026/12/30/china-studying-6th-generation-carrier-fighter-says-pentagon",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-12-30",
+      "date_found": "2026-12-30",
+      "summary": "The Chinese Navy is looking to field sixth-generation fighters from its aircraft carriers, according to the Pentagon’s annual report on Beijing’s military power.  China’s next-generation fighter development efforts may include a naval variant, reads the 2026 China Military Power Report.  “The [People’s Liberation Army] conducted additional flight tests using multiple prototypes, and the PLA Navy is studying the feasibility of a naval variant,” states the annual report. The 2026 report on Chinese military developments referenced a three-engined fighter that can achieve high speeds and travel greater distances. The Chengdu Aircraft Corporation and Shenyang Aircraft Corporation are fielding multiple 6th-generation aircraft",
+      "full_text": "",
+      "tags": [
+        "China",
+        "Foreign Forces",
+        "News & Analysis",
+        "Surface Forces",
+        "U.S. Navy",
+        "China Military Power Report",
+        "CNS Fujian (18)",
+        "CSIS",
+        "Ford-class carrier",
+        "People's Liberation Army Navy"
+      ],
+      "_carrier_keywords": [
+        "aircraft carrier",
+        "carrier"
+      ],
+      "_match_count": 2
+    }
+  ]
+}
