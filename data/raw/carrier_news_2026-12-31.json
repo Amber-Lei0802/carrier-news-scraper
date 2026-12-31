@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-31",
+  "source_count": 1,
+  "item_count": 1,
+  "items": [
+    {
+      "name": "USNI News 2026: A Year in Photos",
+      "url": "https://news.usni.org/2026/12/31/usni-news-2026-a-year-in-photos",
+      "source": "USNI News",
+      "source_domain": "news.usni.org",
+      "date_published": "2026-12-31",
+      "date_found": "2026-12-31",
+      "summary": "From strike group departures to record-breaking fleet exercises off the East Coast to tank battles in the streets of Taiwan and amphibious assaults on the Turkish coast — these are our favorite photos USNI News staff and correspondents took in 2026. Homecomings and Departures USNI News was at the pier when USS George H.W. Bush (CVN-77) departed for the Middle East in March and for the return of USS San Antonio (LPD-17) in April from its split deployment to U.S. Southern Command. Ringside for the Exercise This year, USNI News correspondent Aaron-Matthew Lariosa traveled to Turkey and Taiwan to witness",
+      "full_text": "",
+      "tags": [
+        "News & Analysis",
+        "Surface Forces",
+        "U.S. Coast Guard",
+        "U.S. Marine Corps",
+        "U.S. Navy",
+        "us coast guard",
+        "US Marine Corps",
+        "us navy"
+      ],
+      "_carrier_keywords": [
+        "CVN",
+        "USS George H.W. Bush"
+      ],
+      "_match_count": 2
+    }
+  ]
+}
